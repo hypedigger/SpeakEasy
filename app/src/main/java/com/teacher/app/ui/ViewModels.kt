@@ -21,6 +21,7 @@ import com.teacher.app.data.model.Tense
 import com.teacher.app.data.model.VerbCard
 import com.teacher.app.data.repo.Settings
 import com.teacher.app.data.repo.TeacherRepository
+import com.teacher.app.util.LocalDay
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
@@ -32,6 +33,24 @@ import kotlinx.coroutines.launch
 
 private val app: (CreationExtras) -> TeacherApp = { extras ->
     extras[ViewModelProvider.AndroidViewModelFactory.APPLICATION_KEY] as TeacherApp
+}
+
+/**
+ * Nombre de cartes a intercaler avant de represente une carte ratee.
+ *
+ * Leitner la reprogramme a dix minutes, mais la file de session etant
+ * construite d'un seul bloc, sans cette reinsertion la carte ne reviendrait
+ * qu'a la session suivante : l'etape de re-apprentissage, qui est le coeur
+ * du systeme, serait perdue.
+ */
+private const val RELEARN_GAP = 5
+
+/** Au-dela, on laisse la carte pour plus tard plutot que de boucler dessus. */
+private const val MAX_RELEARN = 2
+
+private fun <T> List<T>.reinsertAfter(index: Int, item: T): List<T> {
+    val target = (index + RELEARN_GAP).coerceIn(0, size)
+    return toMutableList().apply { add(target, item) }
 }
 
 // ---------------------------------------------------------------------------
@@ -93,6 +112,9 @@ data class ReviewUiState(
     val revealed: Boolean = false,
     val ok: Int = 0,
     val failed: Int = 0,
+    val verbId: Long? = null,
+    /** Combien de fois chaque carte a deja ete replacee dans la session. */
+    val relearn: Map<Int, Int> = emptyMap(),
 ) {
     val current: ReviewCard? get() = cards.getOrNull(index)
     val finished: Boolean get() = !loading && index >= cards.size
@@ -131,7 +153,20 @@ class ReviewViewModel(
     }
 
     fun reveal() {
+        val card = _state.value.current ?: return
+        // La reponse s'affiche tout de suite ; le lien vers la conjugaison
+        // apparait ensuite, sans faire attendre l'utilisateur sur une requete.
         _state.value = _state.value.copy(revealed = true)
+        viewModelScope.launch {
+            val verbId = repository.verbForConcept(language, card.conceptId)?.id
+            _state.value = _state.value.let { s ->
+                if (s.current?.conceptId == card.conceptId && s.revealed) {
+                    s.copy(verbId = verbId)
+                } else {
+                    s // la carte a change entre-temps
+                }
+            }
+        }
     }
 
     fun answer(success: Boolean) {
@@ -140,9 +175,19 @@ class ReviewViewModel(
             repository.answer(language, direction, card.conceptId, success)
         }
         _state.value = _state.value.let { s ->
+            val seen = s.relearn[card.conceptId] ?: 0
+            val replace = !success && seen < MAX_RELEARN
             s.copy(
+                cards = if (replace) {
+                    // La carte revient en boite 0 : le badge doit le refleter.
+                    s.cards.reinsertAfter(s.index, card.copy(box = 0, isNew = false))
+                } else {
+                    s.cards
+                },
                 index = s.index + 1,
                 revealed = false,
+                verbId = null,
+                relearn = if (replace) s.relearn + (card.conceptId to seen + 1) else s.relearn,
                 ok = s.ok + if (success) 1 else 0,
                 failed = s.failed + if (success) 0 else 1,
             )
@@ -171,6 +216,8 @@ data class VerbUiState(
     val forms: List<Pair<String, String>> = emptyList(),
     val ok: Int = 0,
     val failed: Int = 0,
+    /** Combien de fois chaque verbe a deja ete replace dans la session. */
+    val relearn: Map<Long, Int> = emptyMap(),
 ) {
     val current: VerbCard? get() = cards.getOrNull(index)
     val finished: Boolean get() = !loading && index >= cards.size
@@ -217,10 +264,18 @@ class VerbViewModel(
             repository.answerVerb(card.verbId, tense, language, success)
         }
         _state.value = _state.value.let { s ->
+            val seen = s.relearn[card.verbId] ?: 0
+            val replace = !success && seen < MAX_RELEARN
             s.copy(
+                cards = if (replace) {
+                    s.cards.reinsertAfter(s.index, card.copy(box = 0, isNew = false))
+                } else {
+                    s.cards
+                },
                 index = s.index + 1,
                 revealed = false,
                 forms = emptyList(),
+                relearn = if (replace) s.relearn + (card.verbId to seen + 1) else s.relearn,
                 ok = s.ok + if (success) 1 else 0,
                 failed = s.failed + if (success) 0 else 1,
             )
@@ -425,7 +480,7 @@ class ProfileViewModel(
     /** Nombre de jours consecutifs travailles, en comptant depuis aujourd'hui ou hier. */
     private fun computeStreak(days: List<Long>): Int {
         if (days.isEmpty()) return 0
-        val today = System.currentTimeMillis() / 86_400_000L
+        val today = LocalDay.index(System.currentTimeMillis())
         val set = days.toSortedSet().reversed().toSet()
         var cursor = when {
             set.contains(today) -> today

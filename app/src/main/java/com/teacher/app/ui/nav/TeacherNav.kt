@@ -104,6 +104,7 @@ fun TeacherNavHost(
                 direction = direction,
                 type = type,
                 onBack = { navController.popBackStack() },
+                onOpenVerb = { verbId -> navController.navigate(Routes.conjugation(verbId)) },
             )
         }
 

@@ -1,6 +1,7 @@
 package com.teacher.app.ui.screens
 
 import androidx.compose.animation.AnimatedVisibility
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -63,6 +64,7 @@ fun ReviewScreen(
     direction: Direction,
     type: ItemType,
     onBack: () -> Unit,
+    onOpenVerb: (Long) -> Unit,
 ) {
     val viewModel: ReviewViewModel = viewModel(factory = ReviewViewModel.Factory)
     val settings = appViewModel()
@@ -149,6 +151,8 @@ fun ReviewScreen(
                             onSpeakExample = {
                                 card.example?.let { speaker.speak(it, language) }
                             },
+                            verbId = state.verbId,
+                            onOpenVerb = onOpenVerb,
                             modifier = Modifier
                                 .weight(1f)
                                 .fillMaxWidth(),
@@ -173,6 +177,8 @@ private fun CardBody(
     ttsEnabled: Boolean,
     onSpeak: () -> Unit,
     onSpeakExample: () -> Unit,
+    verbId: Long?,
+    onOpenVerb: (Long) -> Unit,
     modifier: Modifier = Modifier,
 ) {
     Column(
@@ -273,6 +279,18 @@ private fun CardBody(
                             }
                         }
                     }
+                }
+
+                // Demande initiale : depuis un verbe, acceder a toutes ses
+                // conjugaisons. Le lien n'apparait que si le mot en est un.
+                if (verbId != null) {
+                    Spacer(Modifier.height(16.dp))
+                    Text(
+                        text = "Voir la conjugaison",
+                        style = MaterialTheme.typography.labelLarge,
+                        color = MaterialTheme.colorScheme.primary,
+                        modifier = Modifier.clickable { onOpenVerb(verbId) },
+                    )
                 }
             }
         }

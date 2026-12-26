@@ -10,5 +10,6 @@ local.properties
 
 # donnees personnelles d'apprentissage (notes de cours, lots de generation IA,
 # textes de sites tiers) : utilisees par MON build local, jamais publiees
-data/
+/data/
 DOC-DE-TRAVAIL.md
+AMELIORATIONS.md
