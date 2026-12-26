@@ -30,7 +30,7 @@ gradlew.bat assembleDebug
 
 Requires Android Studio (AGP 9.x) with SDK 37; min SDK 26 (Android 8.0).
 
-The vocabulary database ships as JSON assets (`app/src/main/assets/`), built by the scripts in `tools/` from spreadsheet sources. The `data/` working directory (raw course notes, AI generation batches) is intentionally not part of the repository.
+The vocabulary database ships as JSON assets (`app/src/main/assets/`), assembled by `tools/build_assets.py`. The `data/` working directory (raw course notes, AI generation batches) is intentionally not part of the repository.
 
 ## Content disclaimer
 
