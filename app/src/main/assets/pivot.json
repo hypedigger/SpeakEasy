@@ -16111,10 +16111,11 @@
   ],
   "traductions": {
    "ru": {
-    "texte": "рисовать (Ipf, 2)",
+    "texte": "рисовать",
     "pron": "ri-sa-VAT",
     "exemple": "Дети любят рисовать.",
-    "exemple_fr": "Les enfants aiment dessiner."
+    "exemple_fr": "Les enfants aiment dessiner.",
+    "note": "imperfectif ; perfectif : нарисовать"
    },
    "it": {
     "texte": "disegnare",
@@ -16135,10 +16136,11 @@
   ],
   "traductions": {
    "ru": {
-    "texte": "фотографировать (Ipf, 2)",
+    "texte": "фотографировать",
     "pron": "fa-ta-gra-FI-ra-vat",
     "exemple": "Я люблю фотографировать город.",
-    "exemple_fr": "J'aime photographier la ville."
+    "exemple_fr": "J'aime photographier la ville.",
+    "note": "imperfectif ; perfectif : сфотографировать"
    },
    "it": {
     "texte": "fotografare",
@@ -16184,10 +16186,11 @@
   ],
   "traductions": {
    "ru": {
-    "texte": "аплодировать (Ipf,2)",
+    "texte": "аплодировать",
     "pron": "a-pla-DI-ra-vat",
     "exemple": "Зрители аплодируют артистам.",
-    "exemple_fr": "Les spectateurs applaudissent les artistes."
+    "exemple_fr": "Les spectateurs applaudissent les artistes.",
+    "note": "imperfectif ; + datif"
    },
    "it": {
     "texte": "applaudire",
@@ -16304,10 +16307,11 @@
   ],
   "traductions": {
    "ru": {
-    "texte": "сказать (Pf)",
+    "texte": "сказать",
     "pron": "ska-ZAT",
     "exemple": "Что ты хочешь сказать?",
-    "exemple_fr": "Que veux-tu dire ?"
+    "exemple_fr": "Que veux-tu dire ?",
+    "note": "perfectif de говорить"
    },
    "it": {
     "texte": "dire",
@@ -16394,10 +16398,11 @@
   ],
   "traductions": {
    "ru": {
-    "texte": "выучить (Pf, 1)",
+    "texte": "выучить",
     "pron": "VY-ou-tchit",
     "exemple": "Я хочу выучить это слово.",
-    "exemple_fr": "Je veux apprendre ce mot."
+    "exemple_fr": "Je veux apprendre ce mot.",
+    "note": "perfectif de учить"
    },
    "it": {
     "texte": "imparare",
