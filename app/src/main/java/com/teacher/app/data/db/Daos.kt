@@ -50,6 +50,23 @@ interface ContentDao {
     @Insert(onConflict = OnConflictStrategy.REPLACE)
     suspend fun insertGrammar(items: List<GrammarPageEntity>)
 
+    // --- Resynchronisation du contenu : ne touche jamais a la progression ---
+
+    @Query("DELETE FROM concepts")
+    suspend fun clearConcepts()
+
+    @Query("DELETE FROM translations")
+    suspend fun clearTranslations()
+
+    @Query("DELETE FROM conjugations")
+    suspend fun clearConjugations()
+
+    @Query("DELETE FROM grammar_pages")
+    suspend fun clearGrammar()
+
+    @Query("SELECT * FROM verbs WHERE lang = :lang")
+    suspend fun verbs(lang: String): List<VerbEntity>
+
     @Query("SELECT COUNT(*) FROM concepts")
     suspend fun countConcepts(): Int
 

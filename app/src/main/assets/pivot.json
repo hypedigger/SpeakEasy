@@ -1250,6 +1250,24 @@
   }
  },
  {
+  "id": 2670,
+  "fr": "énormément (vraiment beaucoup)",
+  "pos": "adv",
+  "type": "mot",
+  "tags": [],
+  "origine": [
+   "italien"
+  ],
+  "traductions": {
+   "it": {
+    "texte": "moltissimo",
+    "pron": "mol-TIS-si-mo",
+    "exemple": "Mi piace moltissimo!",
+    "exemple_fr": "Ça me plaît énormément !"
+   }
+  }
+ },
+ {
   "id": 49,
   "fr": "étudiant",
   "pos": null,
@@ -1757,6 +1775,30 @@
     "pron": "bam-BI-no",
     "exemple": "Il bambino gioca in giardino.",
     "exemple_fr": "Le petit garçon joue dans le jardin."
+   }
+  }
+ },
+ {
+  "id": 2636,
+  "fr": "orange (fruit)",
+  "pos": "nom",
+  "type": "mot",
+  "tags": [],
+  "origine": [
+   "russe"
+  ],
+  "traductions": {
+   "ru": {
+    "texte": "апельсин",
+    "pron": "a-piel-SIN",
+    "exemple": "Я ем апельсин.",
+    "exemple_fr": "Je mange une orange."
+   },
+   "it": {
+    "texte": "arancia",
+    "pron": "a-RAN-tcha",
+    "exemple": "Mangio un'arancia.",
+    "exemple_fr": "Je mange une orange."
    }
   }
  },
@@ -2609,6 +2651,24 @@
     "pron": "po-me-RID-djo",
     "exemple": "Nel pomeriggio studio italiano.",
     "exemple_fr": "L'après-midi j'étudie l'italien."
+   }
+  }
+ },
+ {
+  "id": 2637,
+  "fr": "bonjour (en deux mots)",
+  "pos": null,
+  "type": "mot",
+  "tags": [],
+  "origine": [
+   "russe"
+  ],
+  "traductions": {
+   "ru": {
+    "texte": "Добрый день!",
+    "pron": "DO-bry DIEN",
+    "exemple": "Добрый день, Анна!",
+    "exemple_fr": "Bonjour, Anna !"
    }
   }
  },
@@ -3510,6 +3570,24 @@
     "pron": "kon-KOR-so",
     "exemple": "Partecipo a un concorso di musica.",
     "exemple_fr": "Je participe à un concours de musique."
+   }
+  }
+ },
+ {
+  "id": 2638,
+  "fr": "bureau (agence, service)",
+  "pos": "nom",
+  "type": "mot",
+  "tags": [],
+  "origine": [
+   "russe"
+  ],
+  "traductions": {
+   "ru": {
+    "texte": "бюро",
+    "pron": "biou-RO",
+    "exemple": "Где туристическое бюро?",
+    "exemple_fr": "Où est l'agence de tourisme ?"
    }
   }
  },
@@ -6310,7 +6388,7 @@
  },
  {
   "id": 245,
-  "fr": "à la maison, chez soi",
+  "fr": "à la maison, chez soi (y être, position)",
   "pos": null,
   "type": "mot",
   "tags": [],
@@ -6628,6 +6706,24 @@
     "pron": "SKAK-ki",
     "exemple": "Giochiamo a scacchi insieme.",
     "exemple_fr": "Jouons aux échecs ensemble."
+   }
+  }
+ },
+ {
+  "id": 2639,
+  "fr": "il (masculin)",
+  "pos": "pron",
+  "type": "mot",
+  "tags": [],
+  "origine": [
+   "russe"
+  ],
+  "traductions": {
+   "ru": {
+    "texte": "он",
+    "pron": "ON",
+    "exemple": "Он живёт в Москве.",
+    "exemple_fr": "Il habite à Moscou."
    }
   }
  },
@@ -7108,6 +7204,24 @@
     "pron": "as-kol-TA-re",
     "exemple": "Mi piace ascoltare la radio.",
     "exemple_fr": "J'aime écouter la radio."
+   }
+  }
+ },
+ {
+  "id": 2672,
+  "fr": "vivre (sens courant)",
+  "pos": "verbe",
+  "type": "mot",
+  "tags": [],
+  "origine": [
+   "italien"
+  ],
+  "traductions": {
+   "it": {
+    "texte": "vivere",
+    "pron": "VI-ve-re",
+    "exemple": "Vivo in Francia con la mia famiglia.",
+    "exemple_fr": "Je vis en France avec ma famille."
    }
   }
  },
@@ -8019,6 +8133,30 @@
   }
  },
  {
+  "id": 2640,
+  "fr": "pièce (de théâtre)",
+  "pos": "nom",
+  "type": "mot",
+  "tags": [],
+  "origine": [
+   "russe"
+  ],
+  "traductions": {
+   "ru": {
+    "texte": "пьеса",
+    "pron": "PYÉ-sa",
+    "exemple": "Это очень хорошая пьеса.",
+    "exemple_fr": "C'est une très bonne pièce."
+   },
+   "it": {
+    "texte": "opera teatrale",
+    "pron": "O-pe-ra te-a-TRA-le",
+    "exemple": "È un'opera teatrale famosa.",
+    "exemple_fr": "C'est une pièce de théâtre célèbre."
+   }
+  }
+ },
+ {
   "id": 314,
   "fr": "ami",
   "pos": null,
@@ -8241,6 +8379,24 @@
     "exemple": null,
     "exemple_fr": null,
     "note": null
+   }
+  }
+ },
+ {
+  "id": 2641,
+  "fr": "ici (je suis ici, informel)",
+  "pos": "adv",
+  "type": "mot",
+  "tags": [],
+  "origine": [
+   "russe"
+  ],
+  "traductions": {
+   "ru": {
+    "texte": "тут",
+    "pron": "TOUT",
+    "exemple": "Я тут!",
+    "exemple_fr": "Je suis là !"
    }
   }
  },
@@ -8545,6 +8701,30 @@
   }
  },
  {
+  "id": 2642,
+  "fr": "verre (contenant pour boire)",
+  "pos": "nom",
+  "type": "mot",
+  "tags": [],
+  "origine": [
+   "russe"
+  ],
+  "traductions": {
+   "ru": {
+    "texte": "стакан",
+    "pron": "sta-KAN",
+    "exemple": "Дайте, пожалуйста, стакан воды.",
+    "exemple_fr": "Donnez-moi un verre d'eau, s'il vous plaît."
+   },
+   "it": {
+    "texte": "bicchiere",
+    "pron": "bik-KYÈ-re",
+    "exemple": "Vorrei un bicchiere d'acqua.",
+    "exemple_fr": "Je voudrais un verre d'eau."
+   }
+  }
+ },
+ {
   "id": 335,
   "fr": "jeux vidéo",
   "pos": null,
@@ -8597,6 +8777,82 @@
     "exemple": null,
     "exemple_fr": null,
     "note": null
+   }
+  }
+ },
+ {
+  "id": 2662,
+  "fr": "répondre (action achevée)",
+  "pos": "verbe",
+  "type": "mot",
+  "tags": [],
+  "origine": [
+   "russe"
+  ],
+  "traductions": {
+   "ru": {
+    "texte": "ответить",
+    "pron": "at-VIÉ-tit",
+    "exemple": "Он не ответил на вопрос.",
+    "exemple_fr": "Il n'a pas répondu à la question.",
+    "note": "perfectif de отвечать"
+   }
+  }
+ },
+ {
+  "id": 2663,
+  "fr": "acheter (action achevée)",
+  "pos": "verbe",
+  "type": "mot",
+  "tags": [],
+  "origine": [
+   "russe"
+  ],
+  "traductions": {
+   "ru": {
+    "texte": "купить",
+    "pron": "kou-PIT",
+    "exemple": "Мне надо купить хлеб.",
+    "exemple_fr": "Il faut que j'achète du pain.",
+    "note": "perfectif de покупать"
+   }
+  }
+ },
+ {
+  "id": 2664,
+  "fr": "partir, y aller (à pied, action achevée)",
+  "pos": "verbe",
+  "type": "mot",
+  "tags": [],
+  "origine": [
+   "russe"
+  ],
+  "traductions": {
+   "ru": {
+    "texte": "пойти",
+    "pron": "païe-TI",
+    "exemple": "Она пошла домой.",
+    "exemple_fr": "Elle est partie chez elle.",
+    "note": "perfectif de идти"
+   }
+  }
+ },
+ {
+  "id": 2665,
+  "fr": "faire (action achevée)",
+  "pos": "verbe",
+  "type": "mot",
+  "tags": [],
+  "origine": [
+   "russe"
+  ],
+  "traductions": {
+   "ru": {
+    "texte": "сделать",
+    "pron": "ZDIÉ-lat",
+    "exemple": "Я уже сделал домашнее задание.",
+    "exemple_fr": "J'ai déjà fait mes devoirs.",
+    "note": "perfectif de делать"
    }
   }
  },
@@ -10227,6 +10483,25 @@
   }
  },
  {
+  "id": 2643,
+  "fr": "se reposer (ponctuel)",
+  "pos": "verbe",
+  "type": "mot",
+  "tags": [],
+  "origine": [
+   "russe"
+  ],
+  "traductions": {
+   "ru": {
+    "texte": "отдохнуть",
+    "pron": "at-dakh-NOUT",
+    "exemple": "Я хочу отдохнуть.",
+    "exemple_fr": "Je veux me reposer.",
+    "note": "perfectif de отдыхать"
+   }
+  }
+ },
+ {
   "id": 397,
   "fr": "boissons",
   "pos": null,
@@ -10758,6 +11033,60 @@
   }
  },
  {
+  "id": 2644,
+  "fr": "où (\"Où vas-tu ?\", idée de direction)",
+  "pos": "adv",
+  "type": "mot",
+  "tags": [],
+  "origine": [
+   "russe"
+  ],
+  "traductions": {
+   "ru": {
+    "texte": "куда",
+    "pron": "kou-DA",
+    "exemple": "Куда ты идёшь?",
+    "exemple_fr": "Où vas-tu ?"
+   }
+  }
+ },
+ {
+  "id": 2645,
+  "fr": "ici (venez ici, mouvement vers la personne qui parle)",
+  "pos": "adv",
+  "type": "mot",
+  "tags": [],
+  "origine": [
+   "russe"
+  ],
+  "traductions": {
+   "ru": {
+    "texte": "сюда",
+    "pron": "siou-DA",
+    "exemple": "Иди сюда!",
+    "exemple_fr": "Viens ici !"
+   }
+  }
+ },
+ {
+  "id": 2646,
+  "fr": "à la maison, chez soi (y aller, direction)",
+  "pos": "adv",
+  "type": "mot",
+  "tags": [],
+  "origine": [
+   "russe"
+  ],
+  "traductions": {
+   "ru": {
+    "texte": "домой",
+    "pron": "da-MOÏ",
+    "exemple": "Я иду домой.",
+    "exemple_fr": "Je rentre à la maison."
+   }
+  }
+ },
+ {
   "id": 417,
   "fr": "déjà",
   "pos": null,
@@ -10842,6 +11171,42 @@
     "pron": "non lon-TA-no",
     "exemple": "Il parco non è lontano.",
     "exemple_fr": "Le parc n'est pas loin."
+   }
+  }
+ },
+ {
+  "id": 2647,
+  "fr": "à droite (\"il va à droite\", direction)",
+  "pos": "adv",
+  "type": "mot",
+  "tags": [],
+  "origine": [
+   "russe"
+  ],
+  "traductions": {
+   "ru": {
+    "texte": "направо",
+    "pron": "na-PRA-va",
+    "exemple": "Идите направо.",
+    "exemple_fr": "Allez à droite."
+   }
+  }
+ },
+ {
+  "id": 2648,
+  "fr": "à gauche (\"il va à gauche\", direction)",
+  "pos": "adv",
+  "type": "mot",
+  "tags": [],
+  "origine": [
+   "russe"
+  ],
+  "traductions": {
+   "ru": {
+    "texte": "налево",
+    "pron": "na-LIÉ-va",
+    "exemple": "Идите налево.",
+    "exemple_fr": "Allez à gauche."
    }
   }
  },
@@ -11259,6 +11624,24 @@
     "pron": "la-vo-RET-ti ma-NUA-li",
     "exemple": "A scuola facciamo lavoretti manuali.",
     "exemple_fr": "À l'école nous faisons des travaux manuels."
+   }
+  }
+ },
+ {
+  "id": 2649,
+  "fr": "dessin (activité, matière)",
+  "pos": "nom",
+  "type": "mot",
+  "tags": [],
+  "origine": [
+   "russe"
+  ],
+  "traductions": {
+   "ru": {
+    "texte": "рисование",
+    "pron": "ri-sa-VA-ni-ié",
+    "exemple": "Мой сын любит рисование.",
+    "exemple_fr": "Mon fils aime le dessin."
    }
   }
  },
@@ -12438,6 +12821,30 @@
   }
  },
  {
+  "id": 2650,
+  "fr": "bleu (ciel)",
+  "pos": "adj",
+  "type": "mot",
+  "tags": [],
+  "origine": [
+   "russe"
+  ],
+  "traductions": {
+   "ru": {
+    "texte": "голубой",
+    "pron": "ga-lou-BOÏ",
+    "exemple": "У неё голубые глаза.",
+    "exemple_fr": "Elle a les yeux bleus."
+   },
+   "it": {
+    "texte": "celeste",
+    "pron": "tché-LÈ-sté",
+    "exemple": "Ha gli occhi celesti.",
+    "exemple_fr": "Il a les yeux bleu ciel."
+   }
+  }
+ },
+ {
   "id": 478,
   "fr": "bon",
   "pos": null,
@@ -12909,6 +13316,25 @@
     "pron": "TCHE",
     "exemple": "C'è un libro sul tavolo.",
     "exemple_fr": "Il y a un livre sur la table."
+   }
+  }
+ },
+ {
+  "id": 2669,
+  "fr": "il y a (au pluriel)",
+  "pos": "expr",
+  "type": "mot",
+  "tags": [],
+  "origine": [
+   "italien"
+  ],
+  "traductions": {
+   "it": {
+    "texte": "ci sono",
+    "pron": "tchi SO-no",
+    "exemple": "Ci sono molti libri.",
+    "exemple_fr": "Il y a beaucoup de livres.",
+    "note": "au singulier : c’è"
    }
   }
  },
@@ -13990,6 +14416,25 @@
   }
  },
  {
+  "id": 2651,
+  "fr": "aller (en véhicule, régulièrement)",
+  "pos": "verbe",
+  "type": "mot",
+  "tags": [],
+  "origine": [
+   "russe"
+  ],
+  "traductions": {
+   "ru": {
+    "texte": "ездить",
+    "pron": "IÉZ-dit",
+    "exemple": "Я езжу на работу на автобусе.",
+    "exemple_fr": "Je vais au travail en bus.",
+    "note": "trajets répétés ou aller-retour ; un seul trajet : ехать"
+   }
+  }
+ },
+ {
   "id": 538,
   "fr": "faire mal (partie du corps)",
   "pos": null,
@@ -14890,6 +15335,25 @@
   }
  },
  {
+  "id": 2652,
+  "fr": "être (infinitif, passé et futur)",
+  "pos": "verbe",
+  "type": "mot",
+  "tags": [],
+  "origine": [
+   "russe"
+  ],
+  "traductions": {
+   "ru": {
+    "texte": "быть",
+    "pron": "BYT",
+    "exemple": "Он хочет быть врачом.",
+    "exemple_fr": "Il veut être médecin.",
+    "note": "ne s'emploie pas au présent"
+   }
+  }
+ },
+ {
   "id": 571,
   "fr": "dormir",
   "pos": null,
@@ -15519,6 +15983,24 @@
   }
  },
  {
+  "id": 2653,
+  "fr": "là-bas (en montrant, langue parlée)",
+  "pos": "adv",
+  "type": "mot",
+  "tags": [],
+  "origine": [
+   "russe"
+  ],
+  "traductions": {
+   "ru": {
+    "texte": "вон",
+    "pron": "VON",
+    "exemple": "Вон мой дом.",
+    "exemple_fr": "Voilà ma maison, là-bas."
+   }
+  }
+ },
+ {
   "id": 593,
   "fr": "avec",
   "pos": null,
@@ -15716,6 +16198,101 @@
   }
  },
  {
+  "id": 2654,
+  "fr": "entendre (action achevée)",
+  "pos": "verbe",
+  "type": "mot",
+  "tags": [],
+  "origine": [
+   "russe"
+  ],
+  "traductions": {
+   "ru": {
+    "texte": "услышать",
+    "pron": "ou-SLY-chat",
+    "exemple": "Я услышал музыку.",
+    "exemple_fr": "J'ai entendu de la musique.",
+    "note": "perfectif de слышать"
+   }
+  }
+ },
+ {
+  "id": 2655,
+  "fr": "penser, réfléchir (action achevée)",
+  "pos": "verbe",
+  "type": "mot",
+  "tags": [],
+  "origine": [
+   "russe"
+  ],
+  "traductions": {
+   "ru": {
+    "texte": "подумать",
+    "pron": "pa-DOU-mat",
+    "exemple": "Мне надо подумать.",
+    "exemple_fr": "Il faut que je réfléchisse.",
+    "note": "perfectif de думать"
+   }
+  }
+ },
+ {
+  "id": 2656,
+  "fr": "regarder (action achevée)",
+  "pos": "verbe",
+  "type": "mot",
+  "tags": [],
+  "origine": [
+   "russe"
+  ],
+  "traductions": {
+   "ru": {
+    "texte": "посмотреть",
+    "pron": "pa-sma-TRIET",
+    "exemple": "Я хочу посмотреть этот фильм.",
+    "exemple_fr": "Je veux voir ce film.",
+    "note": "perfectif de смотреть"
+   }
+  }
+ },
+ {
+  "id": 2657,
+  "fr": "voir, apercevoir (action achevée)",
+  "pos": "verbe",
+  "type": "mot",
+  "tags": [],
+  "origine": [
+   "russe"
+  ],
+  "traductions": {
+   "ru": {
+    "texte": "увидеть",
+    "pron": "ou-VI-diet",
+    "exemple": "Я увидел его на улице.",
+    "exemple_fr": "Je l'ai aperçu dans la rue.",
+    "note": "perfectif de видеть"
+   }
+  }
+ },
+ {
+  "id": 2658,
+  "fr": "lire (action achevée)",
+  "pos": "verbe",
+  "type": "mot",
+  "tags": [],
+  "origine": [
+   "russe"
+  ],
+  "traductions": {
+   "ru": {
+    "texte": "прочитать",
+    "pron": "pra-tchi-TAT",
+    "exemple": "Я прочитал эту книгу.",
+    "exemple_fr": "J'ai lu ce livre (en entier).",
+    "note": "perfectif de читать"
+   }
+  }
+ },
+ {
   "id": 600,
   "fr": "dire",
   "pos": null,
@@ -15744,6 +16321,63 @@
     "exemple": null,
     "exemple_fr": null,
     "note": null
+   }
+  }
+ },
+ {
+  "id": 2659,
+  "fr": "raconter (action achevée)",
+  "pos": "verbe",
+  "type": "mot",
+  "tags": [],
+  "origine": [
+   "russe"
+  ],
+  "traductions": {
+   "ru": {
+    "texte": "рассказать",
+    "pron": "ras-ska-ZAT",
+    "exemple": "Расскажи мне всё!",
+    "exemple_fr": "Raconte-moi tout !",
+    "note": "perfectif de рассказывать"
+   }
+  }
+ },
+ {
+  "id": 2660,
+  "fr": "montrer (action achevée)",
+  "pos": "verbe",
+  "type": "mot",
+  "tags": [],
+  "origine": [
+   "russe"
+  ],
+  "traductions": {
+   "ru": {
+    "texte": "показать",
+    "pron": "pa-ka-ZAT",
+    "exemple": "Покажите мне карту.",
+    "exemple_fr": "Montrez-moi la carte.",
+    "note": "perfectif de показывать"
+   }
+  }
+ },
+ {
+  "id": 2661,
+  "fr": "partir, y aller (en véhicule, action achevée)",
+  "pos": "verbe",
+  "type": "mot",
+  "tags": [],
+  "origine": [
+   "russe"
+  ],
+  "traductions": {
+   "ru": {
+    "texte": "поехать",
+    "pron": "pa-IÉ-khat",
+    "exemple": "Летом мы поедем на море.",
+    "exemple_fr": "Cet été, nous irons à la mer.",
+    "note": "perfectif de ехать"
    }
   }
  },
@@ -15777,6 +16411,44 @@
     "exemple": null,
     "exemple_fr": null,
     "note": null
+   }
+  }
+ },
+ {
+  "id": 2666,
+  "fr": "écrire (action achevée)",
+  "pos": "verbe",
+  "type": "mot",
+  "tags": [],
+  "origine": [
+   "russe"
+  ],
+  "traductions": {
+   "ru": {
+    "texte": "написать",
+    "pron": "na-pi-SAT",
+    "exemple": "Я написал письмо.",
+    "exemple_fr": "J'ai écrit une lettre.",
+    "note": "perfectif de писать"
+   }
+  }
+ },
+ {
+  "id": 2667,
+  "fr": "dessiner (action achevée)",
+  "pos": "verbe",
+  "type": "mot",
+  "tags": [],
+  "origine": [
+   "russe"
+  ],
+  "traductions": {
+   "ru": {
+    "texte": "нарисовать",
+    "pron": "na-ri-sa-VAT",
+    "exemple": "Она нарисовала дом.",
+    "exemple_fr": "Elle a dessiné une maison.",
+    "note": "perfectif de рисовать"
    }
   }
  },
@@ -19950,6 +20622,24 @@
     "exemple": null,
     "exemple_fr": null,
     "note": null
+   }
+  }
+ },
+ {
+  "id": 2668,
+  "fr": "Comment vas-tu ? (comment va la vie ?)",
+  "pos": null,
+  "type": "phrase",
+  "tags": [],
+  "origine": [
+   "russe"
+  ],
+  "traductions": {
+   "ru": {
+    "texte": "Как живёшь?",
+    "pron": "KAK ji-VIOCH",
+    "exemple": null,
+    "exemple_fr": null
    }
   }
  },
@@ -29122,6 +29812,32 @@
     "pron": "ty LIOU-bich O-va-chtchi",
     "exemple": null,
     "exemple_fr": null
+   }
+  }
+ },
+ {
+  "id": 2671,
+  "fr": "beaucoup",
+  "pos": "adv",
+  "type": "mot",
+  "tags": [],
+  "origine": [
+   "italien"
+  ],
+  "traductions": {
+   "it": {
+    "texte": "molto",
+    "pron": "MOL-to",
+    "exemple": "Oggi ho lavorato molto.",
+    "exemple_fr": "Aujourd'hui, j'ai beaucoup travaillé.",
+    "note": "s'accorde devant un nom : molti amici, molta acqua"
+   },
+   "ru": {
+    "texte": "много",
+    "pron": "MNO-ga",
+    "exemple": "У меня много работы.",
+    "exemple_fr": "J'ai beaucoup de travail.",
+    "note": "+ génitif"
    }
   }
  },

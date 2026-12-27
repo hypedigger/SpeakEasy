@@ -64,12 +64,14 @@ private data class GrammarItem(
 )
 
 /**
- * Charge le contenu embarque (dossier assets) dans la base au premier lancement.
+ * Charge le contenu embarque (dossier assets) dans la base.
  * Le contenu est fige : seule la progression de l'utilisateur evolue ensuite.
  */
 object Seeder {
 
     private const val TAG = "Seeder"
+    private const val PREFS = "content_sync"
+    private const val KEY_SYNCED = "synced_install_time"
 
     /** Reserve de rangs pour les listes personnelles, avant le corpus de frequence. */
     private const val PERSONAL_RANK_SPACE = 100_000
@@ -93,13 +95,23 @@ object Seeder {
     )
 
     /**
-     * Le chargement est fait dans une transaction unique : si quoi que ce soit
-     * echoue, la base reste vide et le prochain lancement recommence proprement,
-     * plutot que de laisser un contenu a moitie charge.
+     * Charge le contenu au premier lancement, puis le resynchronise apres chaque
+     * mise a jour de l'app : sans cela, les mots ajoutes ou corriges n'arriveraient
+     * jamais sur une installation existante.
+     *
+     * Tout se fait dans une transaction unique : si quoi que ce soit echoue, la
+     * base reste dans son etat precedent et le prochain lancement recommence.
+     * La progression, rattachee aux ids des concepts et des verbes, est conservee.
      */
-    suspend fun seedIfNeeded(context: Context, db: TeacherDatabase) {
-        if (db.contentDao().countConcepts() > 0) return
+    suspend fun syncIfNeeded(context: Context, db: TeacherDatabase) {
+        val prefs = context.getSharedPreferences(PREFS, Context.MODE_PRIVATE)
+        val installed = context.packageManager
+            .getPackageInfo(context.packageName, 0).lastUpdateTime
+        val upToDate = prefs.getLong(KEY_SYNCED, 0L) == installed
+        if (upToDate && db.contentDao().countConcepts() > 0) return
+
         db.withTransaction { seed(context, db) }
+        prefs.edit().putLong(KEY_SYNCED, installed).apply()
     }
 
     private suspend fun seed(context: Context, db: TeacherDatabase) {
@@ -113,6 +125,11 @@ object Seeder {
             Log.w(TAG, "pivot.json introuvable ou vide : aucun contenu charge")
             return
         }
+
+        dao.clearConcepts()
+        dao.clearTranslations()
+        dao.clearConjugations()
+        dao.clearGrammar()
 
         dao.insertConcepts(
             pivot.mapIndexed { index, item ->
@@ -200,9 +217,12 @@ object Seeder {
         if (verbs.isEmpty()) return
 
         val dao = db.contentDao()
+        // Un verbe deja connu garde son id : sa progression y est rattachee.
+        val knownIds = dao.verbs(language.code).associate { it.conceptId to it.id }
         val ids = dao.insertVerbs(
             verbs.map { v ->
                 VerbEntity(
+                    id = knownIds[v.id] ?: 0,
                     conceptId = v.id!!,
                     lang = language.code,
                     infinitive = v.infinitif,

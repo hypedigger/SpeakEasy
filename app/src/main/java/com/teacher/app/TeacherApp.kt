@@ -33,7 +33,7 @@ class TeacherApp : Application() {
         settings = Settings(this)
 
         scope.launch {
-            Seeder.seedIfNeeded(this@TeacherApp, database)
+            Seeder.syncIfNeeded(this@TeacherApp, database)
             _contentReady.value = true
         }
     }

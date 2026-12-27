@@ -9,9 +9,10 @@ ASSETS = ROOT / "app" / "src" / "main" / "assets"
 ASSETS.mkdir(parents=True, exist_ok=True)
 
 
-def write(name, obj):
+def write(name, obj, indent=None):
     path = ASSETS / name
-    path.write_text(json.dumps(obj, ensure_ascii=False, separators=(",", ":")),
+    path.write_text(json.dumps(obj, ensure_ascii=False, indent=indent,
+                               separators=None if indent else (",", ":")),
                     encoding="utf-8")
     kb = path.stat().st_size / 1024
     print(f"  {name}: {len(obj)} items, {kb:.0f} Ko")
@@ -21,7 +22,8 @@ def main():
     print("assets ->", ASSETS)
 
     pivot = json.loads((DATA / "pivot.json").read_text(encoding="utf-8"))
-    write("pivot.json", pivot)
+    # indente : les corrections restent lisibles dans les diffs
+    write("pivot.json", pivot, indent=1)
 
     build_verbs("ru-verbs", "ru_verbes.json")
     build_verbs("it-verbs", "it_verbes.json")
